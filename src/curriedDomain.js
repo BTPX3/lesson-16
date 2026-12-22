@@ -1,0 +1,7 @@
+export function curriedDomain (a) {
+    return function (b) {
+        return function (c) {
+            return a+'://'+b+'.'+c
+        }
+    }
+}
