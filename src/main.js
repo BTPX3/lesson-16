@@ -6,5 +6,13 @@ import { createCounter, recursiveSum } from './nestedFunctions.js';
 console.log(curriedAdd(1)(2)(3));
 console.log(curriedDomain('https')('example')('com'));
 console.log(modifyFunction(originalFunction, 3)(4));
-console.log(createCounter(0)(10));
+
+const counter1 = createCounter(0);
+const counter2 = createCounter(10);
+
+console.log(counter1());
+console.log(counter1());
+console.log(counter2());
+console.log(counter2());
+
 console.log(recursiveSum(5));
